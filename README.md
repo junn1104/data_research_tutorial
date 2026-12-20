@@ -52,6 +52,7 @@
 ### 폴더 구성
 
 - `memory_shock_tutorial.ipynb` : 분석 ipynb
+- `index.html` : 분석 ipynb를 HTML로 변환한 웹페이지
 - `collect_ecos.py` : ECOS 데이터 수집 코드
 - `data/ecos/` : ECOS 물가지수 데이터 (2026-12-18 수집)
 - `data/danawa/` : 다나와 월별 가격 기록 (2026-12-01 기록)
